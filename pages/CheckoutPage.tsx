@@ -19,7 +19,7 @@ const Logo = () => (
       <span className="text-[7px] font-bold uppercase tracking-widest text-gray-400 flex justify-between w-full leading-none">
         <span>DESIGN</span>
         <span>•</span>
-        <span className="text-brand-primary font-black">₦{BUNDLE_PRICE.toLocaleString()}</span>
+        <span className="text-brand-primary font-black">KES {BUNDLE_PRICE.toLocaleString()}</span>
       </span>
     </div>
   </div>
@@ -113,12 +113,12 @@ const CheckoutPage: React.FC = () => {
 
   return (
     <div className="min-h-screen bg-transparent text-gray-900 font-sans overflow-x-hidden selection:bg-blue-100 grid-bg">
-      {/* ═══ NIGERIA ANNOUNCEMENT BANNER ═══ */}
+      {/* ═══ KENYA ANNOUNCEMENT BANNER ═══ */}
       <div className="bg-gradient-to-r from-emerald-600 via-emerald-500 to-emerald-600 text-white py-2.5 px-4 text-center relative overflow-hidden">
         <div className="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjAiIGhlaWdodD0iMjAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PGNpcmNsZSBjeD0iMTAiIGN5PSIxMCIgcj0iMSIgZmlsbD0icmdiYSgyNTUsMjU1LDI1NSwwLjEpIi8+PC9zdmc+')] opacity-30"></div>
         <div className="relative z-10 flex items-center justify-center gap-2 text-sm md:text-base font-bold">
-          <span className="text-lg">🇳🇬</span>
-          <span>Now Available in Nigeria!</span>
+          <img src="https://flagcdn.com/w40/ke.png" alt="Kenya flag" className="inline-block w-5 h-5" />
+          <span>Now Available in Kenya!</span>
           <span className="hidden sm:inline text-white/70">•</span>
           <span className="hidden sm:inline text-emerald-100 font-medium">Special Limited Time Offer</span>
         </div>
@@ -185,7 +185,7 @@ const CheckoutPage: React.FC = () => {
         <div className="container mx-auto flex items-center justify-center gap-4 sm:gap-8 text-sm">
           <div className="flex items-center gap-2 shrink-0">
             <Zap size={14} className="text-yellow-400 fill-yellow-400" />
-            <span className="text-xs sm:text-sm font-bold">All 12 courses for just <span className="text-brand-accent">₦{BUNDLE_PRICE.toLocaleString()}</span></span>
+            <span className="text-xs sm:text-sm font-bold">All 12 courses for just <span className="text-brand-accent">KES {BUNDLE_PRICE.toLocaleString()}</span></span>
           </div>
           <div className="w-px h-4 bg-gray-700 hidden sm:block"></div>
           <div className="flex items-center gap-2 shrink-0">
@@ -210,7 +210,7 @@ const CheckoutPage: React.FC = () => {
             className="flex items-center gap-2 bg-gray-900 text-white font-bold text-xs px-5 py-2.5 rounded-full hover:bg-black transition-colors"
           >
             <Download size={14} className="text-yellow-400" />
-            <span className="hidden sm:inline">Download All Courses —</span> ₦{BUNDLE_PRICE.toLocaleString()}
+            <span className="hidden sm:inline">Download All Courses —</span> KES {BUNDLE_PRICE.toLocaleString()}
           </button>
         </div>
       </nav>
@@ -331,7 +331,7 @@ const CheckoutPage: React.FC = () => {
               className="mt-6 md:mt-8 inline-flex items-center gap-1.5 md:gap-3 px-5 md:px-10 py-3.5 md:py-5 bg-gradient-to-r from-blue-600 to-blue-700 text-white rounded-xl md:rounded-2xl font-bold text-[13px] md:text-lg shadow-xl shadow-blue-500/30 hover:shadow-blue-500/40 hover:scale-[1.02] transition-all group w-full sm:w-auto justify-center animate-shimmer border border-blue-400/50"
             >
               <Download size={16} className="md:w-5 md:h-5 shrink-0" />
-              <span className="whitespace-nowrap">Download All Courses — ₦{BUNDLE_PRICE.toLocaleString()}</span>
+              <span className="whitespace-nowrap">Download All Courses — KES {BUNDLE_PRICE.toLocaleString()}</span>
               <ArrowRight size={16} className="md:w-[18px] md:h-[18px] group-hover:translate-x-1 transition-transform shrink-0" />
             </button>
             <p className="mt-4 text-xs md:text-sm text-gray-500 font-medium max-w-[280px] md:max-w-none mx-auto leading-relaxed">Lifetime access • All software included free • 7-day money-back guarantee</p>
@@ -374,7 +374,7 @@ const CheckoutPage: React.FC = () => {
                     Best Value Deal
                   </div>
                   <h2 className="text-3xl md:text-4xl font-display font-bold text-white mb-3">
-                    All {COURSES.length} Courses <span className="text-brand-accent">₦{BUNDLE_PRICE.toLocaleString()}</span>
+                    All {COURSES.length} Courses <span className="text-brand-accent">KES {BUNDLE_PRICE.toLocaleString()}</span>
                   </h2>
                   <p className="text-gray-400 text-sm">
                     Lifetime access to every course. Free software included. 7-day money-back guarantee.
@@ -471,13 +471,13 @@ const CheckoutPage: React.FC = () => {
             <div className="flex items-center gap-3">
               <div className="text-right hidden sm:block">
                 <div className="text-[10px] text-gray-400 uppercase tracking-widest leading-tight">Bundle Price</div>
-                <div className="text-lg font-display font-bold text-white leading-tight">₦{BUNDLE_PRICE.toLocaleString()}</div>
+                <div className="text-lg font-display font-bold text-white leading-tight">KES {BUNDLE_PRICE.toLocaleString()}</div>
               </div>
               <button
                 onClick={() => setShowPaymentModal(true)}
                 className="bg-brand-primary hover:bg-blue-700 text-white font-bold px-5 py-2 rounded-lg flex items-center gap-1.5 transition-all shadow-glow hover:shadow-glow-lg text-sm"
               >
-                <span className="sm:hidden font-display text-base">₦{BUNDLE_PRICE.toLocaleString()}</span>
+                <span className="sm:hidden font-display text-base">KES {BUNDLE_PRICE.toLocaleString()}</span>
                 <Download size={14} />
                 <span>Download All</span>
                 <ArrowRight size={14} />
@@ -523,8 +523,8 @@ const CheckoutPage: React.FC = () => {
                 </div>
                 <h3 className="text-2xl font-display font-bold mb-2">All {COURSES.length} Courses</h3>
                 <div className="flex items-baseline gap-2">
-                  <span className="text-3xl font-display font-black">₦{BUNDLE_PRICE.toLocaleString()}</span>
-                  <span className="text-gray-400 text-sm line-through">₦70,000</span>
+                  <span className="text-3xl font-display font-black">KES {BUNDLE_PRICE.toLocaleString()}</span>
+                  <span className="text-gray-400 text-sm line-through">KES 7,000</span>
                   <span className="bg-emerald-500/20 text-emerald-400 text-xs font-bold px-2 py-0.5 rounded-full">50% OFF</span>
                 </div>
               </div>
@@ -621,7 +621,7 @@ const CheckoutPage: React.FC = () => {
 
               <h2 className="text-3xl font-display font-black text-gray-900 mb-2">Payment Successful!</h2>
               <p className="text-gray-500 mb-6 leading-relaxed">
-                Your payment of <span className="font-bold text-gray-900">₦{BUNDLE_PRICE.toLocaleString()}</span> was received. Welcome to Avada!
+                Your payment of <span className="font-bold text-gray-900">KES {BUNDLE_PRICE.toLocaleString()}</span> was received. Welcome to Avada!
               </p>
 
               <div className="bg-gray-50 rounded-2xl p-5 mb-6 text-left border border-gray-100">

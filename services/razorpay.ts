@@ -10,7 +10,7 @@ export const openSelarCheckout = ({
   params.set('quickcheckout', '1');
   if (email) params.set('email', email);
   if (name) params.set('fullname', name);
-  params.set('currency', 'NGN');
+  params.set('currency', 'KES');
   
   const checkoutUrl = `${baseUrl}?${params.toString()}`;
   window.open(checkoutUrl, '_blank');

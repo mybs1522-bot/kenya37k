@@ -58,8 +58,8 @@ const CtaWithTimer = ({ timeLeft, onClick, variant = 'orange' }: { timeLeft: { h
 
         {/* Price - tighter on mobile */}
         <div className="flex items-baseline gap-2">
-          <span className={`text-sm md:text-lg ${variant === 'dark' ? 'text-slate-500' : 'text-white/50'} line-through font-bold`}>₦110,000</span>
-          <span className={`text-3xl md:text-4xl font-display font-black ${textColor}`}>₦{BUNDLE_PRICE.toLocaleString()}</span>
+          <span className={`text-sm md:text-lg ${variant === 'dark' ? 'text-slate-500' : 'text-white/50'} line-through font-bold`}>KES 11,000</span>
+          <span className={`text-3xl md:text-4xl font-display font-black ${textColor}`}>KES {BUNDLE_PRICE.toLocaleString()}</span>
           <span className={`${variant === 'dark' ? 'bg-emerald-500/20 text-emerald-400' : 'bg-white/20 text-white'} text-[9px] md:text-[10px] font-bold px-1.5 py-0.5 rounded-full`}>66% OFF</span>
         </div>
 
@@ -69,7 +69,7 @@ const CtaWithTimer = ({ timeLeft, onClick, variant = 'orange' }: { timeLeft: { h
           className={`${btnClass} ${btnTextColor} font-bold text-sm md:text-base px-6 md:px-10 py-3.5 md:py-4 rounded-xl md:rounded-2xl flex items-center justify-center gap-2 md:gap-3 group hover:scale-[1.02] active:scale-[0.98] transition-all w-full sm:w-auto`}
         >
           <Download size={16} className="shrink-0" />
-          <span>Download All 12 Courses — ₦{BUNDLE_PRICE.toLocaleString()}</span>
+          <span>Download All 12 Courses — KES {BUNDLE_PRICE.toLocaleString()}</span>
           <ArrowRight size={16} className="group-hover:translate-x-1 transition-transform shrink-0" />
         </button>
 
@@ -117,12 +117,12 @@ const LandingPage: React.FC = () => {
 
   return (
     <div className="min-h-screen bg-gray-50 text-gray-900 font-sans overflow-x-hidden selection:bg-blue-100 grid-bg">
-      {/* ═══ NIGERIA ANNOUNCEMENT BANNER ═══ */}
+      {/* ═══ KENYA ANNOUNCEMENT BANNER ═══ */}
       <div className="bg-gradient-to-r from-emerald-600 via-emerald-500 to-emerald-600 text-white py-2.5 px-4 text-center relative overflow-hidden">
         <div className="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjAiIGhlaWdodD0iMjAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PGNpcmNsZSBjeD0iMTAiIGN5PSIxMCIgcj0iMSIgZmlsbD0icmdiYSgyNTUsMjU1LDI1NSwwLjEpIi8+PC9zdmc+')] opacity-30"></div>
         <div className="relative z-10 flex items-center justify-center gap-2 text-sm md:text-base font-bold">
-          <span className="text-lg">🇳🇬</span>
-          <span>Now Available in Nigeria!</span>
+          <img src="https://flagcdn.com/w40/ke.png" alt="Kenya flag" className="inline-block w-5 h-5" />
+          <span>Now Available in Kenya!</span>
           <span className="hidden sm:inline text-white/70">•</span>
           <span className="hidden sm:inline text-emerald-100 font-medium">Special Limited Time Offer</span>
         </div>
@@ -140,7 +140,7 @@ const LandingPage: React.FC = () => {
             <div className="flex flex-col items-center text-center pt-8 md:pt-16">
               <div className="mb-4 inline-flex flex-col items-center">
                 <div className="inline-flex items-center gap-2 px-4 py-1.5 bg-orange-50 border border-orange-200 rounded-full">
-                  <span className="text-xs font-bold text-slate-700">Start charging <span className="text-orange-600">₦500,000-₦1,000,000</span> for designing and rendering.</span>
+                  <span className="text-xs font-bold text-slate-700">Start charging <span className="text-orange-600">KES 50,000-KES 100,000</span> for designing and rendering.</span>
                 </div>
               </div>
               <h1 className="leading-[1.15] mb-6 text-slate-900 tracking-tight">
@@ -403,7 +403,7 @@ const LandingPage: React.FC = () => {
               <p>Learning complex software can feel overwhelming <strong className="text-slate-900">when you're doing it alone.</strong></p>
               <p>That's why our program is built differently. You aren't just getting tutorial videos; you're joining a community where our team reviews your work, answers your technical questions, and cheers you on as you improve.</p>
               <p>Whether you are a student, a freelancer, or a studio owner, <strong className="text-orange-600">we are here to support your transition</strong> into modern, high-quality 3D rendering. No more struggling with endless YouTube tutorials that leave you confused.</p>
-              <p>You don't need to spend millions of naira on expensive, outdated courses to build a portfolio you can be incredibly proud of.</p>
+              <p>You don't need to spend lots of money on expensive, outdated courses to build a portfolio you can be incredibly proud of.</p>
               
               <div className="my-10 bg-gradient-to-br from-orange-50 to-amber-50 border border-orange-200 rounded-2xl p-6 md:p-8 shadow-soft">
                 <p className="font-bold text-slate-900 text-xl mb-4">Here is How We Support You:</p>
@@ -413,7 +413,7 @@ const LandingPage: React.FC = () => {
                   <li className="flex items-center gap-3"><CheckCircle size={18} className="text-orange-500 shrink-0" /><span className="text-slate-800">24/7 support from team, installation help to course doubts—whenever you're stuck, we're here.</span></li>
                 </ul>
                 <div className="mt-6 pt-6 border-t border-orange-100 flex items-center justify-between">
-                  <span className="text-slate-600 text-sm italic font-bold">A complete learning ecosystem for just ₦37,000.</span>
+                  <span className="text-slate-600 text-sm italic font-bold">A complete learning ecosystem for just KES 3,700.</span>
                   <button onClick={openPaymentModal} className="text-orange-600 font-bold text-sm hover:text-orange-800 flex items-center gap-1 group">Join Our Community <ArrowRight size={14} className="group-hover:translate-x-1 transition-transform" /></button>
                 </div>
               </div>
@@ -607,7 +607,7 @@ const LandingPage: React.FC = () => {
             <div className="relative z-10 w-full flex items-center justify-between">
               <div className="flex flex-col items-start leading-tight gap-1">
                 <span className="text-[11px] md:text-sm font-black uppercase tracking-widest text-yellow-200 animate-pulse bg-black/20 px-2 py-0.5 rounded-md inline-block">⚠️ Offer Ends In {formatTime(timeLeft.h)}:{formatTime(timeLeft.m)}:{formatTime(timeLeft.s)}</span>
-                <span className="text-[15px] md:text-lg font-black uppercase tracking-[0.05em] text-white">Download All Courses — ₦{BUNDLE_PRICE.toLocaleString()}</span>
+                <span className="text-[15px] md:text-lg font-black uppercase tracking-[0.05em] text-white">Download All Courses — KES {BUNDLE_PRICE.toLocaleString()}</span>
               </div>
               <ArrowRight size={24} className="text-white group-hover:translate-x-1 transition-transform drop-shadow-md" />
             </div>
@@ -650,8 +650,8 @@ const LandingPage: React.FC = () => {
                 </div>
                 <h3 className="text-2xl font-display font-bold mb-2">All {COURSES.length} Courses</h3>
                 <div className="flex items-baseline gap-2">
-                  <span className="text-3xl font-display font-black">₦{BUNDLE_PRICE.toLocaleString()}</span>
-                  <span className="text-gray-400 text-sm line-through">₦70,000</span>
+                  <span className="text-3xl font-display font-black">KES {BUNDLE_PRICE.toLocaleString()}</span>
+                  <span className="text-gray-400 text-sm line-through">KES 7,000</span>
                   <span className="bg-emerald-500/20 text-emerald-400 text-xs font-bold px-2 py-0.5 rounded-full">50% OFF</span>
                 </div>
               </div>
@@ -736,7 +736,7 @@ const LandingPage: React.FC = () => {
             </div>
             <h2 className="text-3xl font-display font-black text-gray-900 mb-2">Payment Successful!</h2>
             <p className="text-gray-500 mb-6 leading-relaxed">
-              Your payment of <span className="font-bold text-gray-900">₦{BUNDLE_PRICE.toLocaleString()}</span> was received. Welcome to Avada!
+              Your payment of <span className="font-bold text-gray-900">KES {BUNDLE_PRICE.toLocaleString()}</span> was received. Welcome to Avada!
             </p>
             <div className="bg-gray-50 rounded-2xl p-5 mb-6 text-left border border-gray-100">
               <div className="flex items-center gap-2 mb-2">

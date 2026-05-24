@@ -20,8 +20,8 @@ const RAW_COURSES: Course[] = [
     imageUrl: 'https://lh3.googleusercontent.com/d/1aHEt_z78tYD_0Cn66DiduAnhwn-o8El8',
     color: 'from-blue-600 to-indigo-500',
     students: '48k',
-    price: 7500,
-    originalPrice: 37000,
+    price: 700,
+    originalPrice: 3700,
     learningPoints: [
       'Set up realistic sunlight and night lighting',
       'Make materials look like real wood and glass',
@@ -37,8 +37,8 @@ const RAW_COURSES: Course[] = [
     imageUrl: 'https://drive.google.com/file/d/1fV5bz4JDugh8HxLMJ0fXu5K5sDj3qlSR/view?usp=drive_link',
     color: 'from-red-500 to-red-400',
     students: '42.5k',
-    price: 7500,
-    originalPrice: 37000,
+    price: 700,
+    originalPrice: 3700,
     learningPoints: [
       'Draw floor plans and furniture layouts easily',
       'Print your drawings to scale for construction',
@@ -54,8 +54,8 @@ const RAW_COURSES: Course[] = [
     imageUrl: 'https://drive.google.com/file/d/1N_BbG9kAEwIk541Id53_RV0CWjO1jzAt/view?usp=drive_link',
     color: 'from-red-600 to-red-500',
     students: '38k',
-    price: 7500,
-    originalPrice: 37000,
+    price: 700,
+    originalPrice: 3700,
     learningPoints: [
       'Create 3D buildings with automatic floor plans',
       'Calculate how many bricks and windows you need',
@@ -71,8 +71,8 @@ const RAW_COURSES: Course[] = [
     imageUrl: 'https://drive.google.com/file/d/1wl6by5AO5MiPeoYsZ8F6Zi5AJahoeTQo/view?usp=drive_link',
     color: 'from-blue-500 to-cyan-400',
     students: '55k',
-    price: 7500,
-    originalPrice: 37000,
+    price: 700,
+    originalPrice: 3700,
     learningPoints: [
       'Pull simple shapes into 3D houses instantly',
       'Add furniture, colors, and textures easily',
@@ -88,8 +88,8 @@ const RAW_COURSES: Course[] = [
     imageUrl: 'https://drive.google.com/file/d/1DgmIvkeC2dxGpRpzbIthHQsSdlCty2Xg/view?usp=drive_link',
     color: 'from-cyan-600 to-blue-500',
     students: '22k',
-    price: 7500,
-    originalPrice: 37000,
+    price: 700,
+    originalPrice: 3700,
     learningPoints: [
       'Model complex shapes like twisted towers',
       'Create soft fabrics, pillows, and blankets',
@@ -105,8 +105,8 @@ const RAW_COURSES: Course[] = [
     imageUrl: 'https://drive.google.com/file/d/1XW2DDHVa1Qc15NcZ3wUKMFRT7LkyZMCt/view?usp=drive_link',
     color: 'from-teal-500 to-emerald-400',
     students: '31k',
-    price: 7500,
-    originalPrice: 37000,
+    price: 700,
+    originalPrice: 3700,
     learningPoints: [
       'Add grass, trees, and water instantly',
       'Make people walk and cars drive in your scene',
@@ -122,8 +122,8 @@ const RAW_COURSES: Course[] = [
     imageUrl: 'https://drive.google.com/file/d/1vbV4j6K9sgzbbZ7qlRdgqPTXWiHBPLsr/view?usp=drive_link',
     color: 'from-purple-500 to-pink-500',
     students: '19k',
-    price: 7500,
-    originalPrice: 37000,
+    price: 700,
+    originalPrice: 3700,
     learningPoints: [
       'Real-time lighting (see it as you work)',
       'Drag and drop thousands of free furniture items',
@@ -139,8 +139,8 @@ const RAW_COURSES: Course[] = [
     imageUrl: 'https://drive.google.com/file/d/1SmezP6LwT3yo9aE3oivpGkqS-xycSOyx/view?usp=drive_link',
     color: 'from-blue-500 to-indigo-600',
     students: '25k',
-    price: 7500,
-    originalPrice: 37000,
+    price: 700,
+    originalPrice: 3700,
     learningPoints: [
       'One-click to start walking inside your model',
       'Send a web link so clients can walk around too',
@@ -156,8 +156,8 @@ const RAW_COURSES: Course[] = [
     imageUrl: 'https://drive.google.com/file/d/1s-HzZVKpc9F92mLW2gMOPk0kVrKAqUIS/view?usp=drive_link',
     color: 'from-fuchsia-600 to-purple-600',
     students: '60k',
-    price: 7500,
-    originalPrice: 37000,
+    price: 700,
+    originalPrice: 3700,
     learningPoints: [
       'How to write text to get amazing house images',
       'Create mood boards for clients instantly',
@@ -173,8 +173,8 @@ const RAW_COURSES: Course[] = [
     imageUrl: 'https://drive.google.com/file/d/1xSzSjuL4imlbXwEYMwKw_vhuueDcFtHm/view?usp=drive_link',
     color: 'from-indigo-500 to-purple-500',
     students: '15k',
-    price: 7500,
-    originalPrice: 37000,
+    price: 700,
+    originalPrice: 3700,
     learningPoints: [
       'Turn hand sketches into realistic renders',
       'Change specific parts of an image with AI',
@@ -190,8 +190,8 @@ const RAW_COURSES: Course[] = [
     imageUrl: 'https://drive.google.com/file/d/14EfKoC7BfxXmYxd6t6qIE470yQaX0toW/view?usp=drive_link',
     color: 'from-gray-600 to-gray-400',
     students: '18k',
-    price: 7500,
-    originalPrice: 37000,
+    price: 700,
+    originalPrice: 3700,
     learningPoints: [
       'Create interactive lights and doors',
       'Make realistic fire, water, and wind',
@@ -207,8 +207,8 @@ const RAW_COURSES: Course[] = [
     imageUrl: 'https://drive.google.com/file/d/1FkzIhdu7K5JeRFq7BM1wGV5MND_fLMKe/view?usp=drive_link',
     color: 'from-blue-800 to-blue-600',
     students: '72k',
-    price: 7500,
-    originalPrice: 37000,
+    price: 700,
+    originalPrice: 3700,
     learningPoints: [
       'Fix lighting and colors easily',
       'Add realistic people and trees',
@@ -249,44 +249,44 @@ export const COURSE_CATEGORIES = [
   }
 ];
 
-export const BUNDLE_PRICE = 37000;
-export const BUNDLE_ORIGINAL_PRICE = 444000; // 12 × 37,000
+export const BUNDLE_PRICE = 3700;
+export const BUNDLE_ORIGINAL_PRICE = 44400; // 12 × 3,700
 
 export const TESTIMONIALS: Testimonial[] = [
   {
-    name: 'Chinedu Okafor',
+    name: 'Kevin Otieno',
     role: 'Senior Architect',
-    location: 'Lagos, Nigeria',
-    content: 'The Revit workflow section alone saved our firm countless hours. Undeniable value for Nigerian projects.'
+    location: 'Nairobi, Kenya',
+    content: 'The Revit workflow section alone saved our firm countless hours. Undeniable value for Kenyan projects.'
   },
   {
-    name: 'Amara Eze',
+    name: 'Grace Wanjiku',
     role: '3D Visualizer',
-    location: 'Abuja, Nigeria',
+    location: 'Mombasa, Kenya',
     content: 'V-Ray + 3ds Max combo is a game-changer. My clients in the real estate sector are blown away by the realism.'
   },
   {
-    name: 'Ngozi Adeyemi',
+    name: 'Faith Muthoni',
     role: 'Freelance Designer',
-    location: 'Ibadan, Nigeria',
+    location: 'Kisumu, Kenya',
     content: 'Built my entire freelance portfolio using these courses. Now I charge 3x what I used to for luxury interiors.'
   },
   {
-    name: 'Emeka Nwosu',
+    name: 'Brian Kiprop',
     role: 'Architecture Student',
-    location: 'Port Harcourt, Nigeria',
+    location: 'Eldoret, Kenya',
     content: 'Landed my dream internship at a top firm because I was the only one who knew Enscape VR and AI Design.'
   },
   {
-    name: 'Aisha Mohammed',
+    name: 'Amina Hassan',
     role: 'Interior Designer',
-    location: 'Kano, Nigeria',
-    content: 'I can now present 10 variations to clients in the time it used to take for one. Best ₦7,500 I ever spent.'
+    location: 'Nakuru, Kenya',
+    content: 'I can now present 10 variations to clients in the time it used to take for one. Best KES 700 I ever spent.'
   },
   {
-    name: 'Tunde Bakare',
+    name: 'Dennis Mwangi',
     role: 'Landscape Architect',
-    location: 'Enugu, Nigeria',
+    location: 'Thika, Kenya',
     content: 'D5 Render lets me make changes during client meetings. Blows them away every time. Highly recommended.'
   }
 ];
@@ -298,7 +298,7 @@ export const FAQ_ITEMS: FaqItem[] = [
   },
   {
     question: "Can I buy individual courses or only the bundle?",
-    answer: "Both options are available! Each course is ₦7,500 individually, or get all 12 for just ₦37,000 — saving over ₦53,000. The bundle is by far the best deal."
+    answer: "Both options are available! Each course is KES 700 individually, or get all 12 for just KES 3,700 — saving over KES 5,300. The bundle is by far the best deal."
   },
   {
     question: "Are project files included?",
